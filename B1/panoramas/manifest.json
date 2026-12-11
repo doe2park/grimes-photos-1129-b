@@ -83,8 +83,16 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.049055954544299,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "977379501248b6935df957baac9094a01cabe7c968a6302f648d8c6fab097f2c"
+   "neighbors": [
+    1
+   ],
+   "originalSha256": "977379501248b6935df957baac9094a01cabe7c968a6302f648d8c6fab097f2c",
+   "edgeKinds": {
+    "1": "stairs"
+   },
+   "stairs": [
+    1
+   ]
   },
   {
    "id": "002_f017700",
@@ -110,8 +118,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.0055293431950814,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "55a0173f5ccaebb846da35bcfd535b071f3baa3b93b60a3386afa642725760cd"
+   "neighbors": [
+    0,
+    2
+   ],
+   "originalSha256": "55a0173f5ccaebb846da35bcfd535b071f3baa3b93b60a3386afa642725760cd",
+   "edgeKinds": {
+    "0": "stairs",
+    "2": "stairs"
+   },
+   "stairs": [
+    0,
+    2
+   ]
   },
   {
    "id": "002_f017712",
@@ -137,8 +156,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.99508930285538,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b905f8e5f6d8f5511729aa8468ecd377a3da695aa34284fb3659dc9b90d4ff8c"
+   "neighbors": [
+    1,
+    3
+   ],
+   "originalSha256": "b905f8e5f6d8f5511729aa8468ecd377a3da695aa34284fb3659dc9b90d4ff8c",
+   "edgeKinds": {
+    "1": "stairs",
+    "3": "stairs"
+   },
+   "stairs": [
+    1,
+    3
+   ]
   },
   {
    "id": "002_f017724",
@@ -164,8 +194,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.1583277053896337,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "52a59759dd80947e700cce197c53e6337fc64fab341bec829c6501b53fc64301"
+   "neighbors": [
+    2,
+    4
+   ],
+   "originalSha256": "52a59759dd80947e700cce197c53e6337fc64fab341bec829c6501b53fc64301",
+   "edgeKinds": {
+    "2": "stairs",
+    "4": "stairs"
+   },
+   "stairs": [
+    2,
+    4
+   ]
   },
   {
    "id": "002_f017736",
@@ -191,8 +232,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.120409278772126,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9ca6ee83f84803fe992e1bfd51134eba2b28be1dbd95067c29883c5a083590c9"
+   "neighbors": [
+    3,
+    5
+   ],
+   "originalSha256": "9ca6ee83f84803fe992e1bfd51134eba2b28be1dbd95067c29883c5a083590c9",
+   "edgeKinds": {
+    "3": "stairs",
+    "5": "stairs"
+   },
+   "stairs": [
+    3,
+    5
+   ]
   },
   {
    "id": "002_f017748",
@@ -218,8 +270,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.1051197216997597,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9ee1b69531b05d0f2bcf60a18c75622954134caf81d24e6a8a6717339e2ac761"
+   "neighbors": [
+    4,
+    6
+   ],
+   "originalSha256": "9ee1b69531b05d0f2bcf60a18c75622954134caf81d24e6a8a6717339e2ac761",
+   "edgeKinds": {
+    "4": "stairs",
+    "6": "stairs"
+   },
+   "stairs": [
+    4,
+    6
+   ]
   },
   {
    "id": "002_f017760",
@@ -245,8 +308,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.0575274160913013,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2e11162bc48b9b13dcdc787c3ea1fd0486d10bbe38ef098ecc7da89209b98996"
+   "neighbors": [
+    5,
+    7
+   ],
+   "originalSha256": "2e11162bc48b9b13dcdc787c3ea1fd0486d10bbe38ef098ecc7da89209b98996",
+   "edgeKinds": {
+    "5": "stairs",
+    "7": "stairs"
+   },
+   "stairs": [
+    5,
+    7
+   ]
   },
   {
    "id": "002_f017772",
@@ -272,8 +346,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.0637309721742545,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "8e75bc53cf92c82a27f994ac0b6ab7e93f267642e59fa08042502d7646a030f0"
+   "neighbors": [
+    6,
+    8
+   ],
+   "originalSha256": "8e75bc53cf92c82a27f994ac0b6ab7e93f267642e59fa08042502d7646a030f0",
+   "edgeKinds": {
+    "6": "stairs",
+    "8": "stairs"
+   },
+   "stairs": [
+    6,
+    8
+   ]
   },
   {
    "id": "002_f017784",
@@ -299,8 +384,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.005865444689473,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "830def9f655f0974cc5b892de4dddacc0756b8090cfb3b8e13e0d03945920c92"
+   "neighbors": [
+    7,
+    9
+   ],
+   "originalSha256": "830def9f655f0974cc5b892de4dddacc0756b8090cfb3b8e13e0d03945920c92",
+   "edgeKinds": {
+    "7": "stairs",
+    "9": "stairs"
+   },
+   "stairs": [
+    7,
+    9
+   ]
   },
   {
    "id": "002_f017796",
@@ -326,8 +422,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.012956964042311,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "bad3261bb9aede28b85923f193f5468b1fecc10b4ce73a09ed51f921ce609dbf"
+   "neighbors": [
+    8,
+    10
+   ],
+   "originalSha256": "bad3261bb9aede28b85923f193f5468b1fecc10b4ce73a09ed51f921ce609dbf",
+   "edgeKinds": {
+    "8": "stairs",
+    "10": "stairs"
+   },
+   "stairs": [
+    8,
+    10
+   ]
   },
   {
    "id": "002_f017808",
@@ -353,8 +460,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 2.025676804074914,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "35d4d16d4574c4ca0595e0f697e59b9ec04de8de1cb56fa072e25027d8e951fb"
+   "neighbors": [
+    9,
+    11
+   ],
+   "originalSha256": "35d4d16d4574c4ca0595e0f697e59b9ec04de8de1cb56fa072e25027d8e951fb",
+   "edgeKinds": {
+    "9": "stairs",
+    "11": "stairs"
+   },
+   "stairs": [
+    9,
+    11
+   ]
   },
   {
    "id": "002_f017820",
@@ -380,8 +498,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.877583067467059,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "cf29771586fcde5bb11d76e69dc5c50c18b0f8432db74ef2ea7a348cbb77eddb"
+   "neighbors": [
+    10,
+    12
+   ],
+   "originalSha256": "cf29771586fcde5bb11d76e69dc5c50c18b0f8432db74ef2ea7a348cbb77eddb",
+   "edgeKinds": {
+    "10": "stairs",
+    "12": "stairs"
+   },
+   "stairs": [
+    10,
+    12
+   ]
   },
   {
    "id": "002_f017832",
@@ -407,8 +536,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7554012071998155,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "5350928f8f2571072c01c10b1ac4186665c16679545e6ae7d730fb156c8dfda0"
+   "neighbors": [
+    11,
+    13
+   ],
+   "originalSha256": "5350928f8f2571072c01c10b1ac4186665c16679545e6ae7d730fb156c8dfda0",
+   "edgeKinds": {
+    "11": "stairs",
+    "13": "stairs"
+   },
+   "stairs": [
+    11,
+    13
+   ]
   },
   {
    "id": "002_f017844",
@@ -434,8 +574,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6851182587778704,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "03ffc9a45758e4084c3db56d6cf7da3ceb6841c834faa31cbccbef97b7450952"
+   "neighbors": [
+    12,
+    14
+   ],
+   "originalSha256": "03ffc9a45758e4084c3db56d6cf7da3ceb6841c834faa31cbccbef97b7450952",
+   "edgeKinds": {
+    "12": "stairs",
+    "14": "route"
+   },
+   "stairs": [
+    12
+   ]
   },
   {
    "id": "002_f017856",
@@ -461,8 +611,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6672697721948087,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "430c713b0aa4ef0ee6635f415b43b4392a03818ec859ae2ab4973b6d414197a3"
+   "neighbors": [
+    13,
+    15
+   ],
+   "originalSha256": "430c713b0aa4ef0ee6635f415b43b4392a03818ec859ae2ab4973b6d414197a3",
+   "edgeKinds": {
+    "13": "route",
+    "15": "route"
+   }
   },
   {
    "id": "002_f017868",
@@ -488,8 +645,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.623343269711798,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6a04b4741379f59eebb754874159154a03e9b8938fb6199228c4a4bea714341f"
+   "neighbors": [
+    14,
+    16
+   ],
+   "originalSha256": "6a04b4741379f59eebb754874159154a03e9b8938fb6199228c4a4bea714341f",
+   "edgeKinds": {
+    "14": "route",
+    "16": "route"
+   }
   },
   {
    "id": "002_f017880",
@@ -515,8 +679,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6346407582076594,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "351b08716043393e61e04ffc802e64657846eceaddf035f20ce284928be5c2e8"
+   "neighbors": [
+    15,
+    17
+   ],
+   "originalSha256": "351b08716043393e61e04ffc802e64657846eceaddf035f20ce284928be5c2e8",
+   "edgeKinds": {
+    "15": "route",
+    "17": "route"
+   }
   },
   {
    "id": "002_f017892",
@@ -542,8 +713,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8209912985917693,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6b06da5d629ee845441a835d8a651890eff9449e4e57f3880bf66a1e6645cac0"
+   "neighbors": [
+    16,
+    18
+   ],
+   "originalSha256": "6b06da5d629ee845441a835d8a651890eff9449e4e57f3880bf66a1e6645cac0",
+   "edgeKinds": {
+    "16": "route",
+    "18": "stairs"
+   },
+   "stairs": [
+    18
+   ]
   },
   {
    "id": "002_f017904",
@@ -569,8 +750,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.923200675462362,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "073f4a0f4dd455bb3809cc722feec906fa26346a7f1c459fa1d834dc2e12e1a7"
+   "neighbors": [
+    17,
+    19
+   ],
+   "originalSha256": "073f4a0f4dd455bb3809cc722feec906fa26346a7f1c459fa1d834dc2e12e1a7",
+   "edgeKinds": {
+    "17": "stairs",
+    "19": "stairs"
+   },
+   "stairs": [
+    17,
+    19
+   ]
   },
   {
    "id": "002_f017916",
@@ -596,8 +788,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8378219790850894,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "395d99365fbc09d8191a75d9fd074ffbafd331aada81393148279d4a9241334c"
+   "neighbors": [
+    18,
+    20
+   ],
+   "originalSha256": "395d99365fbc09d8191a75d9fd074ffbafd331aada81393148279d4a9241334c",
+   "edgeKinds": {
+    "18": "stairs",
+    "20": "stairs"
+   },
+   "stairs": [
+    18,
+    20
+   ]
   },
   {
    "id": "002_f017928",
@@ -623,8 +826,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8603966338874889,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "8234059024075278b2c0a79e5b5228d74926d39f412ac9f1df7cc30aff289d62"
+   "neighbors": [
+    19,
+    21
+   ],
+   "originalSha256": "8234059024075278b2c0a79e5b5228d74926d39f412ac9f1df7cc30aff289d62",
+   "edgeKinds": {
+    "19": "stairs",
+    "21": "stairs"
+   },
+   "stairs": [
+    19,
+    21
+   ]
   },
   {
    "id": "002_f017940",
@@ -650,8 +864,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.9786023172934515,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b323061bd3d8f43bb364db1be594ebfcbe8bb4097da0fde98012f05a80982e86"
+   "neighbors": [
+    20,
+    22
+   ],
+   "originalSha256": "b323061bd3d8f43bb364db1be594ebfcbe8bb4097da0fde98012f05a80982e86",
+   "edgeKinds": {
+    "20": "stairs",
+    "22": "stairs"
+   },
+   "stairs": [
+    20,
+    22
+   ]
   },
   {
    "id": "002_f017952",
@@ -677,8 +902,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8179099638720917,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b965e3f76341d4a6df9bf37fcf892ca64fe9a2c42169cfb556ef867c03be70e6"
+   "neighbors": [
+    21,
+    23
+   ],
+   "originalSha256": "b965e3f76341d4a6df9bf37fcf892ca64fe9a2c42169cfb556ef867c03be70e6",
+   "edgeKinds": {
+    "21": "stairs",
+    "23": "stairs"
+   },
+   "stairs": [
+    21,
+    23
+   ]
   },
   {
    "id": "002_f017964",
@@ -704,8 +940,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8981273196012243,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6fd0810b66010eb764b4148a8ebf56d44f913545c0528caa5060a1f6322fa7a0"
+   "neighbors": [
+    22,
+    24
+   ],
+   "originalSha256": "6fd0810b66010eb764b4148a8ebf56d44f913545c0528caa5060a1f6322fa7a0",
+   "edgeKinds": {
+    "22": "stairs",
+    "24": "stairs"
+   },
+   "stairs": [
+    22,
+    24
+   ]
   },
   {
    "id": "002_f017976",
@@ -731,8 +978,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.779105433146082,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "ebbd443a864204473371041f27abfc0b141a5ec47f295668aadb8ecbb90e5d42"
+   "neighbors": [
+    23,
+    25
+   ],
+   "originalSha256": "ebbd443a864204473371041f27abfc0b141a5ec47f295668aadb8ecbb90e5d42",
+   "edgeKinds": {
+    "23": "stairs",
+    "25": "stairs"
+   },
+   "stairs": [
+    23,
+    25
+   ]
   },
   {
    "id": "002_f017988",
@@ -758,8 +1016,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6188150690174208,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "a7dc2f16d6d91c0d314883271e5daede384683325e346a35054c576dcfd614bc"
+   "neighbors": [
+    24,
+    26
+   ],
+   "originalSha256": "a7dc2f16d6d91c0d314883271e5daede384683325e346a35054c576dcfd614bc",
+   "edgeKinds": {
+    "24": "stairs",
+    "26": "route"
+   },
+   "stairs": [
+    24
+   ]
   },
   {
    "id": "002_f018000",
@@ -785,8 +1053,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5690406674308583,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "21af0d0037832e7eaf32d7093acf040e6d419583133e9d8fe103736d8fb9e2a6"
+   "neighbors": [
+    25,
+    27
+   ],
+   "originalSha256": "21af0d0037832e7eaf32d7093acf040e6d419583133e9d8fe103736d8fb9e2a6",
+   "edgeKinds": {
+    "25": "route",
+    "27": "route"
+   }
   },
   {
    "id": "002_f018012",
@@ -812,8 +1087,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.592820366219419,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "cd482f6e2e32e912a6e9b53f14a823efe0217c9a332d08988a509cabbe087973"
+   "neighbors": [
+    26,
+    28
+   ],
+   "originalSha256": "cd482f6e2e32e912a6e9b53f14a823efe0217c9a332d08988a509cabbe087973",
+   "edgeKinds": {
+    "26": "route",
+    "28": "route"
+   }
   },
   {
    "id": "002_f018024",
@@ -839,8 +1121,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.60177193152869,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "75cc46a1503eae62cacdf0123a5a8afd03f7b715905ec0113f52d9e3da29a555"
+   "neighbors": [
+    27,
+    29
+   ],
+   "originalSha256": "75cc46a1503eae62cacdf0123a5a8afd03f7b715905ec0113f52d9e3da29a555",
+   "edgeKinds": {
+    "27": "route",
+    "29": "route"
+   }
   },
   {
    "id": "002_f018036",
@@ -866,8 +1155,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5642662318150613,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4f9425e3040083b068dfe392b1dc7efe41d74805edb75581eccfda3e6a58d9e9"
+   "neighbors": [
+    28,
+    30
+   ],
+   "originalSha256": "4f9425e3040083b068dfe392b1dc7efe41d74805edb75581eccfda3e6a58d9e9",
+   "edgeKinds": {
+    "28": "route",
+    "30": "route"
+   }
   },
   {
    "id": "002_f018048",
@@ -893,8 +1189,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5883896575903194,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "ed44f7199cf5448e4e1407d964262728b7b75e278c063e8dc4500bc4b789e5a9"
+   "neighbors": [
+    29,
+    31
+   ],
+   "originalSha256": "ed44f7199cf5448e4e1407d964262728b7b75e278c063e8dc4500bc4b789e5a9",
+   "edgeKinds": {
+    "29": "route",
+    "31": "route"
+   }
   },
   {
    "id": "002_f018060",
@@ -920,8 +1223,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5829847024627064,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b92f1be29061b5b08aafbdd107b197a6d8b84205b16157d6f7d95828830bf6d2"
+   "neighbors": [
+    30,
+    32
+   ],
+   "originalSha256": "b92f1be29061b5b08aafbdd107b197a6d8b84205b16157d6f7d95828830bf6d2",
+   "edgeKinds": {
+    "30": "route",
+    "32": "route"
+   }
   },
   {
    "id": "002_f018072",
@@ -947,8 +1257,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5525732248997457,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b25153b40c0a6bc69f8d772907e93b5eea9e6484bfe74e5df00c9ef9e63d7c25"
+   "neighbors": [
+    31,
+    33
+   ],
+   "originalSha256": "b25153b40c0a6bc69f8d772907e93b5eea9e6484bfe74e5df00c9ef9e63d7c25",
+   "edgeKinds": {
+    "31": "route",
+    "33": "route"
+   }
   },
   {
    "id": "002_f018084",
@@ -974,8 +1291,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5699047497683374,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f597aa14b16f6f3e2ac26e4e1569beb32c0b2d6ada5ec42cbb0ce29aa75495da"
+   "neighbors": [
+    32,
+    34
+   ],
+   "originalSha256": "f597aa14b16f6f3e2ac26e4e1569beb32c0b2d6ada5ec42cbb0ce29aa75495da",
+   "edgeKinds": {
+    "32": "route",
+    "34": "route"
+   }
   },
   {
    "id": "002_f018096",
@@ -1001,8 +1325,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5630698208513039,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "867090a86b7f23fffd94a7998d4664c5f63dea095c818e458c241ea4c9cdacbf"
+   "neighbors": [
+    33,
+    35
+   ],
+   "originalSha256": "867090a86b7f23fffd94a7998d4664c5f63dea095c818e458c241ea4c9cdacbf",
+   "edgeKinds": {
+    "33": "route",
+    "35": "route"
+   }
   },
   {
    "id": "002_f018108",
@@ -1028,8 +1359,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5390400542701563,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b1177abfa6063fd959ee3359ac606a5c8addd07dcfdaf0c962473192067439e7"
+   "neighbors": [
+    34,
+    36
+   ],
+   "originalSha256": "b1177abfa6063fd959ee3359ac606a5c8addd07dcfdaf0c962473192067439e7",
+   "edgeKinds": {
+    "34": "route",
+    "36": "route"
+   }
   },
   {
    "id": "002_f018120",
@@ -1055,8 +1393,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5620300977974093,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4d14642c4126b254b00c2d0790b69582f617965fe2828393a3860a998e9e0b7e"
+   "neighbors": [
+    35,
+    37
+   ],
+   "originalSha256": "4d14642c4126b254b00c2d0790b69582f617965fe2828393a3860a998e9e0b7e",
+   "edgeKinds": {
+    "35": "route",
+    "37": "route"
+   }
   },
   {
    "id": "002_f018132",
@@ -1082,8 +1427,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5576791611937946,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d59ac9fae01fee93c3eceb18faba809d81eefbbc762a8732f83eabfc57debf07"
+   "neighbors": [
+    36,
+    38
+   ],
+   "originalSha256": "d59ac9fae01fee93c3eceb18faba809d81eefbbc762a8732f83eabfc57debf07",
+   "edgeKinds": {
+    "36": "route",
+    "38": "route"
+   }
   },
   {
    "id": "002_f018144",
@@ -1109,8 +1461,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.522673009676403,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "59a3281d9ddaa9eb69506d33db554e0aa9b0c0a960b93c5b233d00d3d643d2c9"
+   "neighbors": [
+    37,
+    39
+   ],
+   "originalSha256": "59a3281d9ddaa9eb69506d33db554e0aa9b0c0a960b93c5b233d00d3d643d2c9",
+   "edgeKinds": {
+    "37": "route",
+    "39": "route"
+   }
   },
   {
    "id": "002_f018156",
@@ -1136,8 +1495,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5327001695279847,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "8142026ed4a35bd65de3099e24945d355c4f878e16983a3d0c9cac7e9665261e"
+   "neighbors": [
+    38,
+    40
+   ],
+   "originalSha256": "8142026ed4a35bd65de3099e24945d355c4f878e16983a3d0c9cac7e9665261e",
+   "edgeKinds": {
+    "38": "route",
+    "40": "route"
+   }
   },
   {
    "id": "002_f018168",
@@ -1163,8 +1529,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5227922784033545,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4555fa082954b15bede755202a117918a924eef700600cd34236ceb4b7e9ee3f"
+   "neighbors": [
+    39,
+    41
+   ],
+   "originalSha256": "4555fa082954b15bede755202a117918a924eef700600cd34236ceb4b7e9ee3f",
+   "edgeKinds": {
+    "39": "route",
+    "41": "route"
+   }
   },
   {
    "id": "002_f018180",
@@ -1190,8 +1563,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5012848210547585,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "001fb005232321004d3bd71e8ab82929813806e60736d26418886609aadb3a27"
+   "neighbors": [
+    40,
+    42
+   ],
+   "originalSha256": "001fb005232321004d3bd71e8ab82929813806e60736d26418886609aadb3a27",
+   "edgeKinds": {
+    "40": "route",
+    "42": "route"
+   }
   },
   {
    "id": "002_f018192",
@@ -1217,8 +1597,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5182154815369913,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "41b841fe2f01b834eb01aed45f893b1b4f4f57cb15a8ef0ed1590dd54e159f50"
+   "neighbors": [
+    41,
+    43
+   ],
+   "originalSha256": "41b841fe2f01b834eb01aed45f893b1b4f4f57cb15a8ef0ed1590dd54e159f50",
+   "edgeKinds": {
+    "41": "route",
+    "43": "route"
+   }
   },
   {
    "id": "002_f018204",
@@ -1244,8 +1631,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4753870764980679,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d67a0a5cb2c3c3b78e944954ff0f60a29d322a45a6a3fa677ad0af5f54936379"
+   "neighbors": [
+    42,
+    44
+   ],
+   "originalSha256": "d67a0a5cb2c3c3b78e944954ff0f60a29d322a45a6a3fa677ad0af5f54936379",
+   "edgeKinds": {
+    "42": "route",
+    "44": "route"
+   }
   },
   {
    "id": "002_f018216",
@@ -1271,8 +1665,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4717443779978883,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "55a45315f1c119be8a5c675d7f343e8149b26a43ea38151d8e69ec8059a16d4c"
+   "neighbors": [
+    43,
+    45
+   ],
+   "originalSha256": "55a45315f1c119be8a5c675d7f343e8149b26a43ea38151d8e69ec8059a16d4c",
+   "edgeKinds": {
+    "43": "route",
+    "45": "route"
+   }
   },
   {
    "id": "002_f018228",
@@ -1298,8 +1699,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.484738075426117,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "0b645dfadbcdeb5484a005f1a3c7f354c711a49d93f45ba0956a54154dfd0f1a"
+   "neighbors": [
+    44,
+    46
+   ],
+   "originalSha256": "0b645dfadbcdeb5484a005f1a3c7f354c711a49d93f45ba0956a54154dfd0f1a",
+   "edgeKinds": {
+    "44": "route",
+    "46": "route"
+   }
   },
   {
    "id": "002_f018240",
@@ -1325,8 +1733,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4600762245434638,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f0cbe6c3b4f52a94e3de780876204145617d85260c92c3bd1c5da5dcae0fdcb4"
+   "neighbors": [
+    45,
+    47
+   ],
+   "originalSha256": "f0cbe6c3b4f52a94e3de780876204145617d85260c92c3bd1c5da5dcae0fdcb4",
+   "edgeKinds": {
+    "45": "route",
+    "47": "route"
+   }
   },
   {
    "id": "002_f018252",
@@ -1352,8 +1767,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4687166290548976,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "428c8cf1361fddee3604fecec94690a2862465cb0f6ec5f01535055901bb009a"
+   "neighbors": [
+    46,
+    48
+   ],
+   "originalSha256": "428c8cf1361fddee3604fecec94690a2862465cb0f6ec5f01535055901bb009a",
+   "edgeKinds": {
+    "46": "route",
+    "48": "route"
+   }
   },
   {
    "id": "002_f018264",
@@ -1379,8 +1801,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4579887050177032,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "df1562a44ea0a48fa89717b28270117d15bd6f46800cb9dcf1041ea0e382ab44"
+   "neighbors": [
+    47,
+    49
+   ],
+   "originalSha256": "df1562a44ea0a48fa89717b28270117d15bd6f46800cb9dcf1041ea0e382ab44",
+   "edgeKinds": {
+    "47": "route",
+    "49": "route"
+   }
   },
   {
    "id": "002_f018276",
@@ -1406,8 +1835,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4459603413533273,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2416acecfe0ccf4a60f1fad75f3e3252d592a91186f6a51de8b643eecceb8d80"
+   "neighbors": [
+    48,
+    50
+   ],
+   "originalSha256": "2416acecfe0ccf4a60f1fad75f3e3252d592a91186f6a51de8b643eecceb8d80",
+   "edgeKinds": {
+    "48": "route",
+    "50": "route"
+   }
   },
   {
    "id": "002_f018288",
@@ -1433,8 +1869,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4420403961618433,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "20dd3ee52195dc4f7a2123a45cd79dbdd431800fc0df44cc0d9bb2dadf5e7444"
+   "neighbors": [
+    49,
+    51
+   ],
+   "originalSha256": "20dd3ee52195dc4f7a2123a45cd79dbdd431800fc0df44cc0d9bb2dadf5e7444",
+   "edgeKinds": {
+    "49": "route",
+    "51": "route"
+   }
   },
   {
    "id": "002_f018300",
@@ -1460,8 +1903,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4372503207202598,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "5562653dda790e821c3432dd0bf5f810677981286f74791863290b0effed57a6"
+   "neighbors": [
+    50,
+    52
+   ],
+   "originalSha256": "5562653dda790e821c3432dd0bf5f810677981286f74791863290b0effed57a6",
+   "edgeKinds": {
+    "50": "route",
+    "52": "route"
+   }
   },
   {
    "id": "002_f018312",
@@ -1487,8 +1937,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.454579012528626,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6dde378b5b05969d7b5537d2afd167a0e950c200bb509f850073642708a6486d"
+   "neighbors": [
+    51,
+    53
+   ],
+   "originalSha256": "6dde378b5b05969d7b5537d2afd167a0e950c200bb509f850073642708a6486d",
+   "edgeKinds": {
+    "51": "route",
+    "53": "route"
+   }
   },
   {
    "id": "002_f018324",
@@ -1514,8 +1971,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4539198059812541,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c24d3dda062bd0b53563f809136ed3ffdd10f0bdd44c669b13a95884d13c358c"
+   "neighbors": [
+    52,
+    54
+   ],
+   "originalSha256": "c24d3dda062bd0b53563f809136ed3ffdd10f0bdd44c669b13a95884d13c358c",
+   "edgeKinds": {
+    "52": "route",
+    "54": "route"
+   }
   },
   {
    "id": "002_f018336",
@@ -1541,8 +2005,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4869423488581806,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "17947fb0beba11fb9a032dced265049d344e5ef621ab93275604da3f98ce2771"
+   "neighbors": [
+    53,
+    55
+   ],
+   "originalSha256": "17947fb0beba11fb9a032dced265049d344e5ef621ab93275604da3f98ce2771",
+   "edgeKinds": {
+    "53": "route",
+    "55": "route"
+   }
   },
   {
    "id": "002_f018348",
@@ -1568,8 +2039,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5053657387027286,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "01befb3a87f1eb3985c6217d758b38d1b532d8d3b2c0365a8d60bcf91d12cfdb"
+   "neighbors": [
+    54,
+    56
+   ],
+   "originalSha256": "01befb3a87f1eb3985c6217d758b38d1b532d8d3b2c0365a8d60bcf91d12cfdb",
+   "edgeKinds": {
+    "54": "route",
+    "56": "route"
+   }
   },
   {
    "id": "002_f018360",
@@ -1595,8 +2073,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5173228576843432,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "af9aa07eb8ad9a1713cb57a784907a5979e5502af6ed64db0027b6914db6090d"
+   "neighbors": [
+    55,
+    57
+   ],
+   "originalSha256": "af9aa07eb8ad9a1713cb57a784907a5979e5502af6ed64db0027b6914db6090d",
+   "edgeKinds": {
+    "55": "route",
+    "57": "route"
+   }
   },
   {
    "id": "002_f018372",
@@ -1622,8 +2107,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5364082284394467,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c443161487887efdef79d349bccf7082c5116c8c631d4620e83a63f4a718b7c4"
+   "neighbors": [
+    56,
+    58
+   ],
+   "originalSha256": "c443161487887efdef79d349bccf7082c5116c8c631d4620e83a63f4a718b7c4",
+   "edgeKinds": {
+    "56": "route",
+    "58": "route"
+   }
   },
   {
    "id": "002_f018384",
@@ -1649,8 +2141,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5254599448589232,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "7632fdc94c4c0cfa80905b3d61d0abca8e12112c8278b034bc56f259d4787d80"
+   "neighbors": [
+    57,
+    59
+   ],
+   "originalSha256": "7632fdc94c4c0cfa80905b3d61d0abca8e12112c8278b034bc56f259d4787d80",
+   "edgeKinds": {
+    "57": "route",
+    "59": "route"
+   }
   },
   {
    "id": "002_f018396",
@@ -1676,8 +2175,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5480583538095054,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "40ade7d14306e56abd8be86b83eb73173bbfdcd8be2cf98dea655e16613389d7"
+   "neighbors": [
+    58,
+    60
+   ],
+   "originalSha256": "40ade7d14306e56abd8be86b83eb73173bbfdcd8be2cf98dea655e16613389d7",
+   "edgeKinds": {
+    "58": "route",
+    "60": "route"
+   }
   },
   {
    "id": "002_f018408",
@@ -1703,8 +2209,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5597990412635845,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2994532d80df65e5ec9a1d7ccc66ca106688b6ee81b967b003bd1c41f1835051"
+   "neighbors": [
+    59,
+    61
+   ],
+   "originalSha256": "2994532d80df65e5ec9a1d7ccc66ca106688b6ee81b967b003bd1c41f1835051",
+   "edgeKinds": {
+    "59": "route",
+    "61": "route"
+   }
   },
   {
    "id": "002_f018420",
@@ -1730,8 +2243,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5253836293432652,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "3e243f5e40d9ab781faed819b557452032410e86d09a381407da7c530bb10c94"
+   "neighbors": [
+    60,
+    62
+   ],
+   "originalSha256": "3e243f5e40d9ab781faed819b557452032410e86d09a381407da7c530bb10c94",
+   "edgeKinds": {
+    "60": "route",
+    "62": "route"
+   }
   },
   {
    "id": "002_f018432",
@@ -1757,8 +2277,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5418400512747787,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9776c9f7a06fdb46983a4ecf1871211b199e235425db13cc055c4c81b8dbf1a9"
+   "neighbors": [
+    61,
+    63
+   ],
+   "originalSha256": "9776c9f7a06fdb46983a4ecf1871211b199e235425db13cc055c4c81b8dbf1a9",
+   "edgeKinds": {
+    "61": "route",
+    "63": "route"
+   }
   },
   {
    "id": "002_f018444",
@@ -1784,8 +2311,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5297316826636926,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "fe7356d018d185f942eb7e66df44c33428004274abb236b9d9e457064fe3ac58"
+   "neighbors": [
+    62,
+    64
+   ],
+   "originalSha256": "fe7356d018d185f942eb7e66df44c33428004274abb236b9d9e457064fe3ac58",
+   "edgeKinds": {
+    "62": "route",
+    "64": "route"
+   }
   },
   {
    "id": "002_f018456",
@@ -1811,8 +2345,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5003204300819846,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "a795c3599dffbcb1db487601c6c5da478e7ab4885d5cf0a65dacdf7e7c538fdf"
+   "neighbors": [
+    63,
+    65
+   ],
+   "originalSha256": "a795c3599dffbcb1db487601c6c5da478e7ab4885d5cf0a65dacdf7e7c538fdf",
+   "edgeKinds": {
+    "63": "route",
+    "65": "route"
+   }
   },
   {
    "id": "002_f018468",
@@ -1838,8 +2379,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4987521107433857,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6c57e1fdc79a89c0b98ca9251cf3b2c98d056dcd3dabee77fcd22422aaab4c3c"
+   "neighbors": [
+    64,
+    66
+   ],
+   "originalSha256": "6c57e1fdc79a89c0b98ca9251cf3b2c98d056dcd3dabee77fcd22422aaab4c3c",
+   "edgeKinds": {
+    "64": "route",
+    "66": "route"
+   }
   },
   {
    "id": "002_f018480",
@@ -1865,8 +2413,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5099354629321926,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "950e15527afb47c9ce569f8ebdf8cf6f5ad8cb16bd93df9e713919094af21649"
+   "neighbors": [
+    65,
+    67
+   ],
+   "originalSha256": "950e15527afb47c9ce569f8ebdf8cf6f5ad8cb16bd93df9e713919094af21649",
+   "edgeKinds": {
+    "65": "route",
+    "67": "route"
+   }
   },
   {
    "id": "002_f018492",
@@ -1892,8 +2447,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.485851796773856,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "937d3ac035c5181cacb0f94b524245ec0ff6583e995977e8d5d70fa9f6b25605"
+   "neighbors": [
+    66,
+    68
+   ],
+   "originalSha256": "937d3ac035c5181cacb0f94b524245ec0ff6583e995977e8d5d70fa9f6b25605",
+   "edgeKinds": {
+    "66": "route",
+    "68": "route"
+   }
   },
   {
    "id": "002_f018504",
@@ -1919,8 +2481,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5042886394678519,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c5445e139e4e983582d584be74632379a32a851a3d6d9608fb0873fe19089a72"
+   "neighbors": [
+    67,
+    69
+   ],
+   "originalSha256": "c5445e139e4e983582d584be74632379a32a851a3d6d9608fb0873fe19089a72",
+   "edgeKinds": {
+    "67": "route",
+    "69": "route"
+   }
   },
   {
    "id": "002_f018516",
@@ -1946,8 +2515,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5104959317829803,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f554a3509169dec092c9c5ed0920a1eb2c544e017b42c3f6c20eb4854ece486e"
+   "neighbors": [
+    68,
+    70
+   ],
+   "originalSha256": "f554a3509169dec092c9c5ed0920a1eb2c544e017b42c3f6c20eb4854ece486e",
+   "edgeKinds": {
+    "68": "route",
+    "70": "route"
+   }
   },
   {
    "id": "002_f018528",
@@ -1973,8 +2549,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.4905185092076927,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "dda0883ff700005bcc85af2e3ee7a1fbbd9dff189795d5462caddc1753ae93f3"
+   "neighbors": [
+    69,
+    71
+   ],
+   "originalSha256": "dda0883ff700005bcc85af2e3ee7a1fbbd9dff189795d5462caddc1753ae93f3",
+   "edgeKinds": {
+    "69": "route",
+    "71": "route"
+   }
   },
   {
    "id": "002_f018540",
@@ -2000,8 +2583,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5199538406663127,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "37e030dc1c2e997c0e518d67b8657c8a7dea1878f46038fb5a0ed6f70905792b"
+   "neighbors": [
+    70,
+    72
+   ],
+   "originalSha256": "37e030dc1c2e997c0e518d67b8657c8a7dea1878f46038fb5a0ed6f70905792b",
+   "edgeKinds": {
+    "70": "route",
+    "72": "route"
+   }
   },
   {
    "id": "002_f018552",
@@ -2027,8 +2617,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5422621443669442,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "8a79c53305fcfe63a591d07f35f61016d56a8f89aeb3840516dec2a3ce13e24a"
+   "neighbors": [
+    71,
+    73
+   ],
+   "originalSha256": "8a79c53305fcfe63a591d07f35f61016d56a8f89aeb3840516dec2a3ce13e24a",
+   "edgeKinds": {
+    "71": "route",
+    "73": "stairs"
+   },
+   "stairs": [
+    73
+   ]
   },
   {
    "id": "002_f018564",
@@ -2054,8 +2654,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5970380424349013,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "5b54ce088003df11d77278f0c51801b0cebd39c9d30b93dc4d2eb582baec116c"
+   "neighbors": [
+    72,
+    74
+   ],
+   "originalSha256": "5b54ce088003df11d77278f0c51801b0cebd39c9d30b93dc4d2eb582baec116c",
+   "edgeKinds": {
+    "72": "stairs",
+    "74": "route"
+   },
+   "stairs": [
+    72
+   ]
   },
   {
    "id": "002_f018576",
@@ -2081,8 +2691,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.614960361946995,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "1b59685485de55848fdb0c84928d57577f4f1b8fb9930a05654af79f9ad16f54"
+   "neighbors": [
+    73,
+    75
+   ],
+   "originalSha256": "1b59685485de55848fdb0c84928d57577f4f1b8fb9930a05654af79f9ad16f54",
+   "edgeKinds": {
+    "73": "route",
+    "75": "route"
+   }
   },
   {
    "id": "002_f018588",
@@ -2108,8 +2725,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6096418333628293,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4688da2f6b52914ff9e3127d421cf4746cff3d6947a710ba0e3bd503ab2fe056"
+   "neighbors": [
+    74,
+    76
+   ],
+   "originalSha256": "4688da2f6b52914ff9e3127d421cf4746cff3d6947a710ba0e3bd503ab2fe056",
+   "edgeKinds": {
+    "74": "route",
+    "76": "route"
+   }
   },
   {
    "id": "002_f018600",
@@ -2135,8 +2759,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5835816378522,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "47b1499b335f4fe462cb9c01bb6133beacac5e7eff2e0339bb32eb817e2aab6f"
+   "neighbors": [
+    75,
+    77
+   ],
+   "originalSha256": "47b1499b335f4fe462cb9c01bb6133beacac5e7eff2e0339bb32eb817e2aab6f",
+   "edgeKinds": {
+    "75": "route",
+    "77": "route"
+   }
   },
   {
    "id": "002_f018612",
@@ -2162,8 +2793,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5564041515397236,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "32f9c397b15e894c1e092f0abd062151696fc20a6ec50d1ece0f48b667edb293"
+   "neighbors": [
+    76,
+    78
+   ],
+   "originalSha256": "32f9c397b15e894c1e092f0abd062151696fc20a6ec50d1ece0f48b667edb293",
+   "edgeKinds": {
+    "76": "route",
+    "78": "route"
+   }
   },
   {
    "id": "002_f018624",
@@ -2189,8 +2827,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5834520573655055,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "a767d92de525e3ea49b89f1904fa0b6e226e8eff74819725f61a2f1a034fe3ba"
+   "neighbors": [
+    77,
+    79
+   ],
+   "originalSha256": "a767d92de525e3ea49b89f1904fa0b6e226e8eff74819725f61a2f1a034fe3ba",
+   "edgeKinds": {
+    "77": "route",
+    "79": "route"
+   }
   },
   {
    "id": "002_f018636",
@@ -2216,8 +2861,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.564042766977689,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "57033eb8f1f147b125f2e01e1dbcbb49dca1baec39e7d1f0bd34393bdcd11935"
+   "neighbors": [
+    78,
+    80
+   ],
+   "originalSha256": "57033eb8f1f147b125f2e01e1dbcbb49dca1baec39e7d1f0bd34393bdcd11935",
+   "edgeKinds": {
+    "78": "route",
+    "80": "route"
+   }
   },
   {
    "id": "002_f018648",
@@ -2243,8 +2895,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5765892740335232,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "559591d426fbdd1ff13b17b5b4ba4ecebd6ef64fbcaabc012bf85f513f2490c4"
+   "neighbors": [
+    79,
+    81
+   ],
+   "originalSha256": "559591d426fbdd1ff13b17b5b4ba4ecebd6ef64fbcaabc012bf85f513f2490c4",
+   "edgeKinds": {
+    "79": "route",
+    "81": "route"
+   }
   },
   {
    "id": "002_f018660",
@@ -2270,8 +2929,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5879615191266812,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "20b37b8c22a5e14344232b22ae654dacffdbef4920e9db546f7384afa286f792"
+   "neighbors": [
+    80,
+    82
+   ],
+   "originalSha256": "20b37b8c22a5e14344232b22ae654dacffdbef4920e9db546f7384afa286f792",
+   "edgeKinds": {
+    "80": "route",
+    "82": "route"
+   }
   },
   {
    "id": "002_f018672",
@@ -2297,8 +2963,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5620600469288384,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "be582fc8fad9c1d1de56b9b1863f8cb83d07858b63a277992a90abd3998c43be"
+   "neighbors": [
+    81,
+    83
+   ],
+   "originalSha256": "be582fc8fad9c1d1de56b9b1863f8cb83d07858b63a277992a90abd3998c43be",
+   "edgeKinds": {
+    "81": "route",
+    "83": "route"
+   }
   },
   {
    "id": "002_f018684",
@@ -2324,8 +2997,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.594526116745449,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b5a834906b5d77b0ed4dce283353669f1f1eaf72bac18305d73f8fa15af24d60"
+   "neighbors": [
+    82,
+    84
+   ],
+   "originalSha256": "b5a834906b5d77b0ed4dce283353669f1f1eaf72bac18305d73f8fa15af24d60",
+   "edgeKinds": {
+    "82": "route",
+    "84": "route"
+   }
   },
   {
    "id": "002_f018696",
@@ -2351,8 +3031,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5958387117601749,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d3a66f2ff63f81401b37c9cdf71faec9f6c1507e88f0de672936b96fb604671e"
+   "neighbors": [
+    83,
+    85
+   ],
+   "originalSha256": "d3a66f2ff63f81401b37c9cdf71faec9f6c1507e88f0de672936b96fb604671e",
+   "edgeKinds": {
+    "83": "route",
+    "85": "route"
+   }
   },
   {
    "id": "002_f018708",
@@ -2378,8 +3065,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5814878785459268,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "21c6416302731a3998531e08e4338b464a0e67657ed6c7289c1a42caf8c9935d"
+   "neighbors": [
+    84,
+    86
+   ],
+   "originalSha256": "21c6416302731a3998531e08e4338b464a0e67657ed6c7289c1a42caf8c9935d",
+   "edgeKinds": {
+    "84": "route",
+    "86": "route"
+   }
   },
   {
    "id": "002_f018720",
@@ -2405,8 +3099,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5955116598172534,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "ffb785fe582ec51299653b10868ce44dab2d76bc2c2090f0492c836fbbec7f1d"
+   "neighbors": [
+    85,
+    87
+   ],
+   "originalSha256": "ffb785fe582ec51299653b10868ce44dab2d76bc2c2090f0492c836fbbec7f1d",
+   "edgeKinds": {
+    "85": "route",
+    "87": "route"
+   }
   },
   {
    "id": "002_f018732",
@@ -2432,8 +3133,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.604449834155341,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "72c86ee290b040cad705329fd5917daace49b0df29f70377fab93af915fbdb5c"
+   "neighbors": [
+    86,
+    88
+   ],
+   "originalSha256": "72c86ee290b040cad705329fd5917daace49b0df29f70377fab93af915fbdb5c",
+   "edgeKinds": {
+    "86": "route",
+    "88": "route"
+   }
   },
   {
    "id": "002_f018744",
@@ -2459,8 +3167,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5825365141297816,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c2b3d89ece6e870b1f4f5a9d4fc16bb8da8c30085e4f48212602424533eda96f"
+   "neighbors": [
+    87,
+    89
+   ],
+   "originalSha256": "c2b3d89ece6e870b1f4f5a9d4fc16bb8da8c30085e4f48212602424533eda96f",
+   "edgeKinds": {
+    "87": "route",
+    "89": "route"
+   }
   },
   {
    "id": "002_f018756",
@@ -2486,8 +3201,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5980010956516022,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "5c460c990dab893a732a6948a628db32b9275dadfe2b91281d0c7c4403041cdb"
+   "neighbors": [
+    88,
+    90
+   ],
+   "originalSha256": "5c460c990dab893a732a6948a628db32b9275dadfe2b91281d0c7c4403041cdb",
+   "edgeKinds": {
+    "88": "route",
+    "90": "route"
+   }
   },
   {
    "id": "002_f018768",
@@ -2513,8 +3235,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6101571628007587,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "86cd35ee96e407ab8210667965ee66afe0422a037867cad9d260fc18419e9121"
+   "neighbors": [
+    89,
+    91
+   ],
+   "originalSha256": "86cd35ee96e407ab8210667965ee66afe0422a037867cad9d260fc18419e9121",
+   "edgeKinds": {
+    "89": "route",
+    "91": "route"
+   }
   },
   {
    "id": "002_f018780",
@@ -2540,8 +3269,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.588882575358161,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "0c05966ba931dfc9752a568163789f8b30eff92a13c98fa23867dbcc419c03e6"
+   "neighbors": [
+    90,
+    92
+   ],
+   "originalSha256": "0c05966ba931dfc9752a568163789f8b30eff92a13c98fa23867dbcc419c03e6",
+   "edgeKinds": {
+    "90": "route",
+    "92": "route"
+   }
   },
   {
    "id": "002_f018792",
@@ -2567,8 +3303,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6158426269249695,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c1aa980e0403d80a593b716f4a6bd0c0722233175d10ec106c197a1143f5334b"
+   "neighbors": [
+    91,
+    93
+   ],
+   "originalSha256": "c1aa980e0403d80a593b716f4a6bd0c0722233175d10ec106c197a1143f5334b",
+   "edgeKinds": {
+    "91": "route",
+    "93": "route"
+   }
   },
   {
    "id": "002_f018804",
@@ -2594,8 +3337,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 0.896309634098003,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "587e520692580049c2abb6cf9eb0fe742b1cf602f32446c1c02e57c8bbcf1f39"
+   "neighbors": [
+    92,
+    94
+   ],
+   "originalSha256": "587e520692580049c2abb6cf9eb0fe742b1cf602f32446c1c02e57c8bbcf1f39",
+   "edgeKinds": {
+    "92": "route",
+    "94": "route"
+   }
   },
   {
    "id": "002_f018816",
@@ -2621,8 +3371,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 0.8796519725706613,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2d81b12a882bc946f14a877ab13d3aeec7aab80e6ed528851e7c5119dee9a750"
+   "neighbors": [
+    93,
+    95
+   ],
+   "originalSha256": "2d81b12a882bc946f14a877ab13d3aeec7aab80e6ed528851e7c5119dee9a750",
+   "edgeKinds": {
+    "93": "route",
+    "95": "route"
+   }
   },
   {
    "id": "002_f018828",
@@ -2648,8 +3405,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 0.9025587585128161,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "3679307df5caf2a2d36afc5b1eaf75aa9004c3a030f121e1b2c6989c1e30cf97"
+   "neighbors": [
+    94,
+    96
+   ],
+   "originalSha256": "3679307df5caf2a2d36afc5b1eaf75aa9004c3a030f121e1b2c6989c1e30cf97",
+   "edgeKinds": {
+    "94": "route",
+    "96": "route"
+   }
   },
   {
    "id": "002_f018840",
@@ -2675,8 +3439,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6790310290950305,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "e45412f16b9494817f196cbe783befcb99f6768c032bf2e9aaab05a58470d473"
+   "neighbors": [
+    95,
+    97
+   ],
+   "originalSha256": "e45412f16b9494817f196cbe783befcb99f6768c032bf2e9aaab05a58470d473",
+   "edgeKinds": {
+    "95": "route",
+    "97": "route"
+   }
   },
   {
    "id": "002_f018852",
@@ -2702,8 +3473,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6714736325544077,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f074f0127fe2a165f1dfa4ba3f0f6065b9520b8a5ecb31632e159fb4366d8d05"
+   "neighbors": [
+    96,
+    98
+   ],
+   "originalSha256": "f074f0127fe2a165f1dfa4ba3f0f6065b9520b8a5ecb31632e159fb4366d8d05",
+   "edgeKinds": {
+    "96": "route",
+    "98": "route"
+   }
   },
   {
    "id": "002_f018864",
@@ -2729,8 +3507,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.681196446700536,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "89a2d37550affc4452f76c6d3806054d7d0bc75d82aca2040cde52d9fc1d2922"
+   "neighbors": [
+    97,
+    99
+   ],
+   "originalSha256": "89a2d37550affc4452f76c6d3806054d7d0bc75d82aca2040cde52d9fc1d2922",
+   "edgeKinds": {
+    "97": "route",
+    "99": "route"
+   }
   },
   {
    "id": "002_f018876",
@@ -2756,8 +3541,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7068167245234207,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "ac2c5792e3b828cb53d59cb64c093d163cf7a781c718d5802da05b61aa2595de"
+   "neighbors": [
+    98,
+    100
+   ],
+   "originalSha256": "ac2c5792e3b828cb53d59cb64c093d163cf7a781c718d5802da05b61aa2595de",
+   "edgeKinds": {
+    "98": "route",
+    "100": "route"
+   }
   },
   {
    "id": "002_f018888",
@@ -2783,8 +3575,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6959665930442451,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "63cf75bf32713fac941cf3ea14976610ae6d15b825e6de00fc3a4eb0de4141ae"
+   "neighbors": [
+    99,
+    101
+   ],
+   "originalSha256": "63cf75bf32713fac941cf3ea14976610ae6d15b825e6de00fc3a4eb0de4141ae",
+   "edgeKinds": {
+    "99": "route",
+    "101": "route"
+   }
   },
   {
    "id": "002_f018900",
@@ -2810,8 +3609,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7030998469736929,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "112a7d51dab1093732b0bdfac29334a2f73ccb3c3e63a5c522a5a72de1216904"
+   "neighbors": [
+    100,
+    102
+   ],
+   "originalSha256": "112a7d51dab1093732b0bdfac29334a2f73ccb3c3e63a5c522a5a72de1216904",
+   "edgeKinds": {
+    "100": "route",
+    "102": "route"
+   }
   },
   {
    "id": "002_f018912",
@@ -2837,8 +3643,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6937798075363197,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4ac933ce0b86f89ee63f85b03d25f3d1c6efffe809664bb21c647bc1d432292a"
+   "neighbors": [
+    101,
+    103
+   ],
+   "originalSha256": "4ac933ce0b86f89ee63f85b03d25f3d1c6efffe809664bb21c647bc1d432292a",
+   "edgeKinds": {
+    "101": "route",
+    "103": "route"
+   }
   },
   {
    "id": "002_f018924",
@@ -2864,8 +3677,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6683026618012615,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d136f636498e0049f0f329f99cbf8df7564bdcb68ddfe70d1daa4b96de44a2ea"
+   "neighbors": [
+    102,
+    104
+   ],
+   "originalSha256": "d136f636498e0049f0f329f99cbf8df7564bdcb68ddfe70d1daa4b96de44a2ea",
+   "edgeKinds": {
+    "102": "route",
+    "104": "route"
+   }
   },
   {
    "id": "002_f018936",
@@ -2891,8 +3711,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.669862994364296,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "877f26e34c80d4e50b21b3216f0aa1999ede2a78d2259598285bdff5c70d666a"
+   "neighbors": [
+    103,
+    105
+   ],
+   "originalSha256": "877f26e34c80d4e50b21b3216f0aa1999ede2a78d2259598285bdff5c70d666a",
+   "edgeKinds": {
+    "103": "route",
+    "105": "route"
+   }
   },
   {
    "id": "002_f018948",
@@ -2918,8 +3745,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.638382051337084,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "5e3256829fe9d51a63e1a237fe514748025d4447d1824be2995fcb3ac0e87ad1"
+   "neighbors": [
+    104,
+    106
+   ],
+   "originalSha256": "5e3256829fe9d51a63e1a237fe514748025d4447d1824be2995fcb3ac0e87ad1",
+   "edgeKinds": {
+    "104": "route",
+    "106": "route"
+   }
   },
   {
    "id": "002_f018960",
@@ -2945,8 +3779,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6750870406132634,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "23fe5cc350af485570fd6d15d30e9eb0745ae6bd74744fc7d04440798bbf4b72"
+   "neighbors": [
+    105,
+    107
+   ],
+   "originalSha256": "23fe5cc350af485570fd6d15d30e9eb0745ae6bd74744fc7d04440798bbf4b72",
+   "edgeKinds": {
+    "105": "route",
+    "107": "route"
+   }
   },
   {
    "id": "002_f018972",
@@ -2972,8 +3813,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.67265216967923,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "403f93dcac4ebfb17dda7fb14f556233094f2453d7e5236386bbc69ce63ccd9e"
+   "neighbors": [
+    106,
+    108
+   ],
+   "originalSha256": "403f93dcac4ebfb17dda7fb14f556233094f2453d7e5236386bbc69ce63ccd9e",
+   "edgeKinds": {
+    "106": "route",
+    "108": "route"
+   }
   },
   {
    "id": "002_f018984",
@@ -2999,8 +3847,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.651881701349069,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "eda46049cb5a5b9fe9f0cd7c7f1694daec56d0daf359d63a835642fa0321b8ff"
+   "neighbors": [
+    107,
+    109
+   ],
+   "originalSha256": "eda46049cb5a5b9fe9f0cd7c7f1694daec56d0daf359d63a835642fa0321b8ff",
+   "edgeKinds": {
+    "107": "route",
+    "109": "route"
+   }
   },
   {
    "id": "002_f018996",
@@ -3026,8 +3881,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.670496883293442,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "7505495b37be83b690447963aced2c9034287823a7da3e9940b38944f55f3fe9"
+   "neighbors": [
+    108,
+    110
+   ],
+   "originalSha256": "7505495b37be83b690447963aced2c9034287823a7da3e9940b38944f55f3fe9",
+   "edgeKinds": {
+    "108": "route",
+    "110": "route"
+   }
   },
   {
    "id": "002_f019008",
@@ -3053,8 +3915,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6623847375416698,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "a6c9118f6bb051235ef909c7a98228a0a18ac97c51a33ae98cade41ecf0fb9f2"
+   "neighbors": [
+    109,
+    111
+   ],
+   "originalSha256": "a6c9118f6bb051235ef909c7a98228a0a18ac97c51a33ae98cade41ecf0fb9f2",
+   "edgeKinds": {
+    "109": "route",
+    "111": "route"
+   }
   },
   {
    "id": "002_f019020",
@@ -3080,8 +3949,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.661240558362584,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2166525fcd91180188ddc63d07676f9e233bcd233a3e72ef647269925eddc51b"
+   "neighbors": [
+    110,
+    112
+   ],
+   "originalSha256": "2166525fcd91180188ddc63d07676f9e233bcd233a3e72ef647269925eddc51b",
+   "edgeKinds": {
+    "110": "route",
+    "112": "route"
+   }
   },
   {
    "id": "002_f019032",
@@ -3107,8 +3983,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.674177476217455,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d9caa64f43057b5f71c3907f30262c7b2fc02f9c3141336cf35065eeb53bc58a"
+   "neighbors": [
+    111,
+    113
+   ],
+   "originalSha256": "d9caa64f43057b5f71c3907f30262c7b2fc02f9c3141336cf35065eeb53bc58a",
+   "edgeKinds": {
+    "111": "route",
+    "113": "route"
+   }
   },
   {
    "id": "002_f019044",
@@ -3134,8 +4017,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6931314266297086,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "7491e99a10f1c86c733ef562e59f313e80786d8b7721c5f600e068d5e14f0599"
+   "neighbors": [
+    112,
+    114
+   ],
+   "originalSha256": "7491e99a10f1c86c733ef562e59f313e80786d8b7721c5f600e068d5e14f0599",
+   "edgeKinds": {
+    "112": "route",
+    "114": "route"
+   }
   },
   {
    "id": "002_f019056",
@@ -3161,8 +4051,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6643774912165998,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d0fc72acb2ef3f2801029b3e5824342d50ccdccb99801d541ccc23a99585c3a0"
+   "neighbors": [
+    113,
+    115
+   ],
+   "originalSha256": "d0fc72acb2ef3f2801029b3e5824342d50ccdccb99801d541ccc23a99585c3a0",
+   "edgeKinds": {
+    "113": "route",
+    "115": "route"
+   }
   },
   {
    "id": "002_f019068",
@@ -3188,8 +4085,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.676367682782267,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "45a968e5346283cbfa539956d5edcc04dcecdd3117e115c0c3d530268a084cce"
+   "neighbors": [
+    114,
+    116
+   ],
+   "originalSha256": "45a968e5346283cbfa539956d5edcc04dcecdd3117e115c0c3d530268a084cce",
+   "edgeKinds": {
+    "114": "route",
+    "116": "route"
+   }
   },
   {
    "id": "002_f019080",
@@ -3215,8 +4119,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6729888450930055,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6b091b21f104caa8035b2e132c7bbcf5ce7dc1fd4b76e324f0acd7f5ed7fe1c6"
+   "neighbors": [
+    115,
+    117
+   ],
+   "originalSha256": "6b091b21f104caa8035b2e132c7bbcf5ce7dc1fd4b76e324f0acd7f5ed7fe1c6",
+   "edgeKinds": {
+    "115": "route",
+    "117": "route"
+   }
   },
   {
    "id": "002_f019092",
@@ -3242,8 +4153,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6469478882449184,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "e66be97d6b9c7a7cc294ea9db2549af0bdf15d4fe0446bfe783b0e8b2d8bbeb4"
+   "neighbors": [
+    116,
+    118
+   ],
+   "originalSha256": "e66be97d6b9c7a7cc294ea9db2549af0bdf15d4fe0446bfe783b0e8b2d8bbeb4",
+   "edgeKinds": {
+    "116": "route",
+    "118": "route"
+   }
   },
   {
    "id": "002_f019104",
@@ -3269,8 +4187,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6504780263276029,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "945148e3ea9c888d64079b8d026b7cb40f3ed1ce4ba023d5d5b267b68ad063a8"
+   "neighbors": [
+    117,
+    119
+   ],
+   "originalSha256": "945148e3ea9c888d64079b8d026b7cb40f3ed1ce4ba023d5d5b267b68ad063a8",
+   "edgeKinds": {
+    "117": "route",
+    "119": "route"
+   }
   },
   {
    "id": "002_f019116",
@@ -3296,8 +4221,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6590043995606987,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2587989e37e0db3c0b96c2516758eb934fe9e27898feb74fb0fea18e94d4be8f"
+   "neighbors": [
+    118,
+    120
+   ],
+   "originalSha256": "2587989e37e0db3c0b96c2516758eb934fe9e27898feb74fb0fea18e94d4be8f",
+   "edgeKinds": {
+    "118": "route",
+    "120": "route"
+   }
   },
   {
    "id": "002_f019128",
@@ -3323,8 +4255,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6409265080312139,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d99ae2d90a69ba1ad73608233ea8681a7669802f0bfd8c16df253ab67a61d0f6"
+   "neighbors": [
+    119,
+    121
+   ],
+   "originalSha256": "d99ae2d90a69ba1ad73608233ea8681a7669802f0bfd8c16df253ab67a61d0f6",
+   "edgeKinds": {
+    "119": "route",
+    "121": "route"
+   }
   },
   {
    "id": "002_f019140",
@@ -3350,8 +4289,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6370874029362366,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "59784589b33b90556710070de32994468085ee007d35db56630e75e59aed790b"
+   "neighbors": [
+    120,
+    122
+   ],
+   "originalSha256": "59784589b33b90556710070de32994468085ee007d35db56630e75e59aed790b",
+   "edgeKinds": {
+    "120": "route",
+    "122": "route"
+   }
   },
   {
    "id": "002_f019152",
@@ -3377,8 +4323,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6685233112257816,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "fd178a08d7c074827e93cafe3675c59ac6b2ad3717b00fdbdbb05d89896ed16b"
+   "neighbors": [
+    121,
+    123
+   ],
+   "originalSha256": "fd178a08d7c074827e93cafe3675c59ac6b2ad3717b00fdbdbb05d89896ed16b",
+   "edgeKinds": {
+    "121": "route",
+    "123": "route"
+   }
   },
   {
    "id": "002_f019164",
@@ -3404,8 +4357,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.674466802191457,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "0b1188a19b747cb4a68578b38efc249189a909c541446fb7513fc0a3be0ca86f"
+   "neighbors": [
+    122,
+    124
+   ],
+   "originalSha256": "0b1188a19b747cb4a68578b38efc249189a909c541446fb7513fc0a3be0ca86f",
+   "edgeKinds": {
+    "122": "route",
+    "124": "route"
+   }
   },
   {
    "id": "002_f019176",
@@ -3431,8 +4391,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6902703266103334,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "50414a19546fa4aa3a97eebbb59baee6bfe2b9b6c0ef2bc38f14709aa8af32ce"
+   "neighbors": [
+    123,
+    125
+   ],
+   "originalSha256": "50414a19546fa4aa3a97eebbb59baee6bfe2b9b6c0ef2bc38f14709aa8af32ce",
+   "edgeKinds": {
+    "123": "route",
+    "125": "route"
+   }
   },
   {
    "id": "002_f019188",
@@ -3458,8 +4425,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6995564355524184,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "15c2aa82d6729c032ae17ae1ff8cb2bd6681b83aedf48a7dd311c19b9eaf52a6"
+   "neighbors": [
+    124,
+    126
+   ],
+   "originalSha256": "15c2aa82d6729c032ae17ae1ff8cb2bd6681b83aedf48a7dd311c19b9eaf52a6",
+   "edgeKinds": {
+    "124": "route",
+    "126": "route"
+   }
   },
   {
    "id": "002_f019200",
@@ -3485,8 +4459,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6598867468483132,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "747c618bd2938c96cff786957a83296c17593883ae56240eb224c7638cbe53e9"
+   "neighbors": [
+    125,
+    127
+   ],
+   "originalSha256": "747c618bd2938c96cff786957a83296c17593883ae56240eb224c7638cbe53e9",
+   "edgeKinds": {
+    "125": "route",
+    "127": "route"
+   }
   },
   {
    "id": "002_f019212",
@@ -3512,8 +4493,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6556512473829557,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "137e0fb84693b6dce16a39e4b7c4c0dd4c08442b6b9c428fd5cabfcacb8d721d"
+   "neighbors": [
+    126,
+    128
+   ],
+   "originalSha256": "137e0fb84693b6dce16a39e4b7c4c0dd4c08442b6b9c428fd5cabfcacb8d721d",
+   "edgeKinds": {
+    "126": "route",
+    "128": "route"
+   }
   },
   {
    "id": "002_f019224",
@@ -3539,8 +4527,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6433146146522564,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6008b098928fb9d5ea5f64463e0bd3615174f9dd223c95d6b40b858d11aeb335"
+   "neighbors": [
+    127,
+    129
+   ],
+   "originalSha256": "6008b098928fb9d5ea5f64463e0bd3615174f9dd223c95d6b40b858d11aeb335",
+   "edgeKinds": {
+    "127": "route",
+    "129": "route"
+   }
   },
   {
    "id": "002_f019236",
@@ -3566,8 +4561,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6149828500315202,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "4aa73de38c5e5826d8eff15839826e2992017d98fbd2f6c135a5c0f104bd6a7e"
+   "neighbors": [
+    128,
+    130
+   ],
+   "originalSha256": "4aa73de38c5e5826d8eff15839826e2992017d98fbd2f6c135a5c0f104bd6a7e",
+   "edgeKinds": {
+    "128": "route",
+    "130": "route"
+   }
   },
   {
    "id": "002_f019248",
@@ -3593,8 +4595,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.62360123202963,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "ac27d2aba43aad391989d2038797af043113fec9eba429aacde2d1d94e38517f"
+   "neighbors": [
+    129,
+    131
+   ],
+   "originalSha256": "ac27d2aba43aad391989d2038797af043113fec9eba429aacde2d1d94e38517f",
+   "edgeKinds": {
+    "129": "route",
+    "131": "route"
+   }
   },
   {
    "id": "002_f019260",
@@ -3620,8 +4629,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6190400642538254,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c99a975ed3acadc0289a8d5d184f454f0877b9568dce1dcf3c634b1f78880cf5"
+   "neighbors": [
+    130,
+    132
+   ],
+   "originalSha256": "c99a975ed3acadc0289a8d5d184f454f0877b9568dce1dcf3c634b1f78880cf5",
+   "edgeKinds": {
+    "130": "route",
+    "132": "route"
+   }
   },
   {
    "id": "002_f019272",
@@ -3647,8 +4663,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5876300300492758,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "1388ac85896b79720985ab8aa9bf05e619df0d949b3dc6a05b9847af82e8e080"
+   "neighbors": [
+    131,
+    133
+   ],
+   "originalSha256": "1388ac85896b79720985ab8aa9bf05e619df0d949b3dc6a05b9847af82e8e080",
+   "edgeKinds": {
+    "131": "route",
+    "133": "route"
+   }
   },
   {
    "id": "002_f019284",
@@ -3674,8 +4697,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.597281096813333,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9ba5b83689e536d116ad3adc686a72bd5c64b03d59efdcc617e7c2c77eec8cd9"
+   "neighbors": [
+    132,
+    134
+   ],
+   "originalSha256": "9ba5b83689e536d116ad3adc686a72bd5c64b03d59efdcc617e7c2c77eec8cd9",
+   "edgeKinds": {
+    "132": "route",
+    "134": "route"
+   }
   },
   {
    "id": "002_f019296",
@@ -3701,8 +4731,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6173641852092473,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9877985ecb5d8936e9f2f42384f2cd5a7093c84935bfb6bb2299b4dc2be90bf7"
+   "neighbors": [
+    133,
+    135
+   ],
+   "originalSha256": "9877985ecb5d8936e9f2f42384f2cd5a7093c84935bfb6bb2299b4dc2be90bf7",
+   "edgeKinds": {
+    "133": "route",
+    "135": "stairs"
+   },
+   "stairs": [
+    135
+   ]
   },
   {
    "id": "002_f019308",
@@ -3728,8 +4768,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7291757973084838,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "b59eb10ce07f01495512a9e4b5e4b7a267f60a50b80307d0fb0595494f6331a1"
+   "neighbors": [
+    134,
+    136
+   ],
+   "originalSha256": "b59eb10ce07f01495512a9e4b5e4b7a267f60a50b80307d0fb0595494f6331a1",
+   "edgeKinds": {
+    "134": "stairs",
+    "136": "stairs"
+   },
+   "stairs": [
+    134,
+    136
+   ]
   },
   {
    "id": "002_f019320",
@@ -3755,8 +4806,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6835746338536204,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "74f233fd51c56ed252b5082db88ad68afd970aec3985d71c83060c1b2c99b4fc"
+   "neighbors": [
+    135,
+    137
+   ],
+   "originalSha256": "74f233fd51c56ed252b5082db88ad68afd970aec3985d71c83060c1b2c99b4fc",
+   "edgeKinds": {
+    "135": "stairs",
+    "137": "stairs"
+   },
+   "stairs": [
+    135,
+    137
+   ]
   },
   {
    "id": "002_f019332",
@@ -3782,8 +4844,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6549161450405032,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "32367e6b809784f64533443cc828bf009b00a23fd42af061208314e841616484"
+   "neighbors": [
+    136,
+    138
+   ],
+   "originalSha256": "32367e6b809784f64533443cc828bf009b00a23fd42af061208314e841616484",
+   "edgeKinds": {
+    "136": "stairs",
+    "138": "stairs"
+   },
+   "stairs": [
+    136,
+    138
+   ]
   },
   {
    "id": "002_f019344",
@@ -3809,8 +4882,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6499081940381393,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "d1ec5cc7f1eb96c037cc9aeae3556fab8930812df8bcc1c4a2f08d956a7a8186"
+   "neighbors": [
+    137,
+    139
+   ],
+   "originalSha256": "d1ec5cc7f1eb96c037cc9aeae3556fab8930812df8bcc1c4a2f08d956a7a8186",
+   "edgeKinds": {
+    "137": "stairs",
+    "139": "stairs"
+   },
+   "stairs": [
+    137,
+    139
+   ]
   },
   {
    "id": "002_f019356",
@@ -3836,8 +4920,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.595712714885205,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "cbf1da686acdba44286263dd19faab2cec872516e142157b592491054e63223d"
+   "neighbors": [
+    138,
+    140
+   ],
+   "originalSha256": "cbf1da686acdba44286263dd19faab2cec872516e142157b592491054e63223d",
+   "edgeKinds": {
+    "138": "stairs",
+    "140": "stairs"
+   },
+   "stairs": [
+    138,
+    140
+   ]
   },
   {
    "id": "002_f019368",
@@ -3863,8 +4958,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5208116440359385,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "568adc964e5829cd0249b0711a69526f1d74df3c79d5f7a157503207a75cc9a4"
+   "neighbors": [
+    139,
+    141
+   ],
+   "originalSha256": "568adc964e5829cd0249b0711a69526f1d74df3c79d5f7a157503207a75cc9a4",
+   "edgeKinds": {
+    "139": "stairs",
+    "141": "stairs"
+   },
+   "stairs": [
+    139,
+    141
+   ]
   },
   {
    "id": "002_f019380",
@@ -3890,8 +4996,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.677349589523721,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f4cbd03836c6c7250c83141d62aee7eb08ea23c3a4673c9fcfe176f035c7dcd3"
+   "neighbors": [
+    140,
+    142
+   ],
+   "originalSha256": "f4cbd03836c6c7250c83141d62aee7eb08ea23c3a4673c9fcfe176f035c7dcd3",
+   "edgeKinds": {
+    "140": "stairs",
+    "142": "route"
+   },
+   "stairs": [
+    140
+   ]
   },
   {
    "id": "002_f019392",
@@ -3917,8 +5033,15 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6632435148468057,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9eb67fd11f7d09f3a6df2279d48da958e59d9b6376f756d96ddc83a1099539d6"
+   "neighbors": [
+    141,
+    143
+   ],
+   "originalSha256": "9eb67fd11f7d09f3a6df2279d48da958e59d9b6376f756d96ddc83a1099539d6",
+   "edgeKinds": {
+    "141": "route",
+    "143": "route"
+   }
   },
   {
    "id": "002_f019404",
@@ -3944,8 +5067,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6596488109981529,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6ed73a6621745bbb1848df83097f3882cf00b3fe4d89676852d380c94191c75c"
+   "neighbors": [
+    142,
+    144
+   ],
+   "originalSha256": "6ed73a6621745bbb1848df83097f3882cf00b3fe4d89676852d380c94191c75c",
+   "edgeKinds": {
+    "142": "route",
+    "144": "stairs"
+   },
+   "stairs": [
+    144
+   ]
   },
   {
    "id": "002_f019416",
@@ -3971,8 +5104,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8276950134532735,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "f19a6afdc55d74fec5a23265cb89c4fbc2b6c7a03cbf4b856d43cc841bb0726a"
+   "neighbors": [
+    143,
+    145
+   ],
+   "originalSha256": "f19a6afdc55d74fec5a23265cb89c4fbc2b6c7a03cbf4b856d43cc841bb0726a",
+   "edgeKinds": {
+    "143": "stairs",
+    "145": "stairs"
+   },
+   "stairs": [
+    143,
+    145
+   ]
   },
   {
    "id": "002_f019428",
@@ -3998,8 +5142,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.823597758089539,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "c1e38715c9fa54bf726b6f2eb29f4a96ac6fc5587e056ed9768ae32f11c462c5"
+   "neighbors": [
+    144,
+    146
+   ],
+   "originalSha256": "c1e38715c9fa54bf726b6f2eb29f4a96ac6fc5587e056ed9768ae32f11c462c5",
+   "edgeKinds": {
+    "144": "stairs",
+    "146": "stairs"
+   },
+   "stairs": [
+    144,
+    146
+   ]
   },
   {
    "id": "002_f019440",
@@ -4025,8 +5180,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.8043474038680163,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "040078646d649218f507cecfde9af92fca881331c62622bcb9688302d9e15d8c"
+   "neighbors": [
+    145,
+    147
+   ],
+   "originalSha256": "040078646d649218f507cecfde9af92fca881331c62622bcb9688302d9e15d8c",
+   "edgeKinds": {
+    "145": "stairs",
+    "147": "stairs"
+   },
+   "stairs": [
+    145,
+    147
+   ]
   },
   {
    "id": "002_f019452",
@@ -4052,8 +5218,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7758234694632504,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "0dab957dd9b7449a5be951ee83d274a78ab959e33608e801a13df09c8756be59"
+   "neighbors": [
+    146,
+    148
+   ],
+   "originalSha256": "0dab957dd9b7449a5be951ee83d274a78ab959e33608e801a13df09c8756be59",
+   "edgeKinds": {
+    "146": "stairs",
+    "148": "stairs"
+   },
+   "stairs": [
+    146,
+    148
+   ]
   },
   {
    "id": "002_f019464",
@@ -4079,8 +5256,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.9169287745292376,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "69d12e3d540933dceb6b27d6f610e8fc2490c035a5de8098c9b5faaf83b5dde1"
+   "neighbors": [
+    147,
+    149
+   ],
+   "originalSha256": "69d12e3d540933dceb6b27d6f610e8fc2490c035a5de8098c9b5faaf83b5dde1",
+   "edgeKinds": {
+    "147": "stairs",
+    "149": "route"
+   },
+   "stairs": [
+    147
+   ]
   },
   {
    "id": "002_f019476",
@@ -4106,8 +5293,18 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.5426592794257346,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "0f7cfd1af0ec275dfb69a0cf6199a7eefe0dfd8e45df6672e8808a76e7847ebc"
+   "neighbors": [
+    148,
+    150
+   ],
+   "originalSha256": "0f7cfd1af0ec275dfb69a0cf6199a7eefe0dfd8e45df6672e8808a76e7847ebc",
+   "edgeKinds": {
+    "148": "route",
+    "150": "stairs"
+   },
+   "stairs": [
+    150
+   ]
   },
   {
    "id": "002_f019488",
@@ -4133,8 +5330,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6949092761153608,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "590937a8c59900d578d02f780dbcff155f0f3d99fbe0e6689a129b66f0e42e2f"
+   "neighbors": [
+    149,
+    151
+   ],
+   "originalSha256": "590937a8c59900d578d02f780dbcff155f0f3d99fbe0e6689a129b66f0e42e2f",
+   "edgeKinds": {
+    "149": "stairs",
+    "151": "stairs"
+   },
+   "stairs": [
+    149,
+    151
+   ]
   },
   {
    "id": "002_f019500",
@@ -4160,8 +5368,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6007034104574815,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "bac26cdd1b800c1b0dd74734b3598c2912a0c26948d3d6d42d29c140ef6ea119"
+   "neighbors": [
+    150,
+    152
+   ],
+   "originalSha256": "bac26cdd1b800c1b0dd74734b3598c2912a0c26948d3d6d42d29c140ef6ea119",
+   "edgeKinds": {
+    "150": "stairs",
+    "152": "stairs"
+   },
+   "stairs": [
+    150,
+    152
+   ]
   },
   {
    "id": "002_f019512",
@@ -4187,8 +5406,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6916893274387856,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "9d07d6dc5df53948edb6a45e8ff4f62b85f83aad554e8e858e872a0b05010060"
+   "neighbors": [
+    151,
+    153
+   ],
+   "originalSha256": "9d07d6dc5df53948edb6a45e8ff4f62b85f83aad554e8e858e872a0b05010060",
+   "edgeKinds": {
+    "151": "stairs",
+    "153": "stairs"
+   },
+   "stairs": [
+    151,
+    153
+   ]
   },
   {
    "id": "002_f019524",
@@ -4214,8 +5444,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.6301265625890426,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "fb4dcead88e6ce1ef40783089c49d222917267013f788feb2d0fd98dcc8a5407"
+   "neighbors": [
+    152,
+    154
+   ],
+   "originalSha256": "fb4dcead88e6ce1ef40783089c49d222917267013f788feb2d0fd98dcc8a5407",
+   "edgeKinds": {
+    "152": "stairs",
+    "154": "stairs"
+   },
+   "stairs": [
+    152,
+    154
+   ]
   },
   {
    "id": "002_f019536",
@@ -4241,8 +5482,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7237362952916966,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "00d04d1939da30252809b1bc6d0976eb1fa8fd1e6496af7f5b6d8020052654f9"
+   "neighbors": [
+    153,
+    155
+   ],
+   "originalSha256": "00d04d1939da30252809b1bc6d0976eb1fa8fd1e6496af7f5b6d8020052654f9",
+   "edgeKinds": {
+    "153": "stairs",
+    "155": "stairs"
+   },
+   "stairs": [
+    153,
+    155
+   ]
   },
   {
    "id": "002_f019548",
@@ -4268,8 +5520,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.717537215025323,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "47fa988aa20e24c222d069e2f4efccb8051fc02b9705661e58918bc6fb22fa7e"
+   "neighbors": [
+    154,
+    156
+   ],
+   "originalSha256": "47fa988aa20e24c222d069e2f4efccb8051fc02b9705661e58918bc6fb22fa7e",
+   "edgeKinds": {
+    "154": "stairs",
+    "156": "stairs"
+   },
+   "stairs": [
+    154,
+    156
+   ]
   },
   {
    "id": "002_f019560",
@@ -4295,8 +5558,19 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7445781883183429,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "6ddaece3a6aaa87ef04806ae7607d4315d7adf38535564e9949893c632bab5a6"
+   "neighbors": [
+    155,
+    157
+   ],
+   "originalSha256": "6ddaece3a6aaa87ef04806ae7607d4315d7adf38535564e9949893c632bab5a6",
+   "edgeKinds": {
+    "155": "stairs",
+    "157": "stairs"
+   },
+   "stairs": [
+    155,
+    157
+   ]
   },
   {
    "id": "002_f019572",
@@ -4322,8 +5596,16 @@
    "level": "stairs",
    "cameraAboveBimFloor": 1.7545594183509587,
    "sfmModel": 0,
-   "neighbors": [],
-   "originalSha256": "2fdf15d57519f65854e4c0223db94f71f5ce8735bb1dc2442b21df358616750c"
+   "neighbors": [
+    156
+   ],
+   "originalSha256": "2fdf15d57519f65854e4c0223db94f71f5ce8735bb1dc2442b21df358616750c",
+   "edgeKinds": {
+    "156": "stairs"
+   },
+   "stairs": [
+    156
+   ]
   }
  ],
  "published": {
@@ -4331,5 +5613,31 @@
   "encoding": "JPEG quality 80, 4096x2048; mobile/ copies 2048x1024, quality 80",
   "hashes": "stations[].sha256 = published 4096x2048 file; stations[].originalSha256 = source frame before re-encoding",
   "builder": "work/public-photos/build_photo_sites.py"
+ },
+ "navigation": "Consecutive stations of one walked clip (sourceFrame step <= 24 frames, <= 1.5 m, no floor change outside the stairs) = route, or stairs where a stair station changes height; stations of different passes <= 1.0 m apart on the same floor (height difference <= 0.5 m, not on the stairs) with no BIM wall between them at 1.0 m and 1.7 m above the slab = link-bim-clear (inferred from design walls, not from photos; at most 3 per station). Interpolation is a visual blend. Not collision-certified or surveyed.",
+ "route": {
+  "builder": "work/public-photos/photo_routes.py",
+  "params": {
+   "seqMaxFrames": 24,
+   "seqMaxMetres": 1.5,
+   "floorChangeMetres": 0.5,
+   "crossRadiusMetres": 1.0,
+   "crossRiseMetres": 0.5,
+   "crossMinFrames": 240,
+   "crossPerStation": 3,
+   "wallTest": "multifloor_review.bim_clear_test (1.0 m, 1.7 m above slab)"
+  },
+  "edges": {
+   "route": 115,
+   "stairs": 42,
+   "link-bim-clear": 0,
+   "sequenceBreaks": 0,
+   "crossCandidates": 0,
+   "crossBlocked": 0,
+   "stationsWithNeighbours": 158
+  },
+  "components": [
+   158
+  ]
  }
 }
